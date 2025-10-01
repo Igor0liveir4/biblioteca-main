@@ -1,33 +1,32 @@
-# 📚 Sistema de Gerenciamento de Biblioteca (SQLite + Python)
+# 📚 Sistema de Biblioteca em Python + SQLite + Streamlit
 
-Este é um sistema simples de gerenciamento de biblioteca feito em **Python**, utilizando o banco de dados **SQLite**. Ele permite **cadastrar, listar, atualizar** e **remover livros** de uma base de dados local (`biblioteca.db`).
+Este é um sistema de **Biblioteca** desenvolvido em **Python**, com persistência em banco de dados **SQLite** e interface gráfica usando **Streamlit**.  
 
-## 🚀 Funcionalidades
-
-- ✅ Criar automaticamente a tabela de livros no banco de dados.
-- 📥 Cadastrar novos livros com informações como título, autor e ano.
-- 📃 Listar todos os livros cadastrados.
-- 🔄 Atualizar a disponibilidade de um livro.
-- ❌ Remover um livro pelo ID.
-
-## 🗂 Estrutura da Tabela
-
-A tabela `clientes` possui os seguintes campos:
-
-| Campo        | Tipo     | Descrição                            |
-|--------------|----------|---------------------------------------|
-| `id`         | INTEGER  | Chave primária (auto incremento)     |
-| `titulo`     | TEXT     | Título do livro                      |
-| `autor`      | TEXT     | Autor do livro                       |
-| `ano`        | INTEGER  | Ano de lançamento do livro           |
-| `disponivel` | TEXT     | Disponibilidade (Sim/Não)            |
-
-> 💡 *Dica:* Você pode renomear a tabela para `livros`, se desejar um nome mais intuitivo.
+O sistema permite:  
+✅ Cadastrar livros  
+✅ Listar todos os livros cadastrados  
+✅ Atualizar a disponibilidade (Sim/Não)  
+✅ Remover livros  
 
 ---
 
-## 🧪 Como usar
+## 🚀 Tecnologias utilizadas
+- Python 3
+- SQLite
+- Streamlit
+- Git / GitHub
 
-1. **Execute o script Python**:
+---
+
+## 📂 Estrutura do projeto
+- `main.py` → Código principal do sistema (funções + interface Streamlit)  
+- `biblioteca.db` → Banco de dados SQLite  
+- `README.md` → Documentação do projeto  
+
+---
+
+## ⚙️ Como executar o projeto
+
+1. Clone este repositório:
    ```bash
-   python biblioteca.py
+   git clone https://github.com/SEU-USUARIO/biblioteca.git
